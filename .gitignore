@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Firebase service account
+src/config/*.json
