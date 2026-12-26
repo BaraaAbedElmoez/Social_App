@@ -14,8 +14,8 @@ export interface IUser {
   email: string;
   password: string;
   age: number;
-   friends?: Types.ObjectId[];
-    profilePic?:string
+  friends?: Types.ObjectId[];
+  profilePic?:string
   phone?: string;
   address?: string ;
   gender?: GenderEnum;

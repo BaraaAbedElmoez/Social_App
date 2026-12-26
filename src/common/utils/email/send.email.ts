@@ -15,7 +15,7 @@ export const sendEmail=async(mailOptions: Mail.Options)=>
 {
     
     const info=await transport.sendMail({
-        from :`my mohap ${EMAIL}`,
+        from :`my app ${EMAIL}`,
         ...mailOptions
     })
     console.log(`message`,info.messageId);
